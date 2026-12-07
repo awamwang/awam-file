@@ -85,6 +85,12 @@ python -m awam_resource_gateway open-dopus "awam://knowledge/logseq-main"
 
 See [docs/uri-spec.md](docs/uri-spec.md) for the full specification.
 
+## Documentation
+
+- [Usage guide for the A File Manager extension](docs/usage.md) (Chinese) — installing and using this project as the AFM extension `awam.file-gateway`
+- [docs/uri-spec.md](docs/uri-spec.md) — full `awam://` URI specification
+- [docs/browser-bookmarks.md](docs/browser-bookmarks.md) · [docs/qbittorrent-webui.md](docs/qbittorrent-webui.md)
+
 ## Configuration
 
 Configuration lives in environment variables. A `.env` file at the project root is loaded at startup and is gitignored; variables already present in the environment take precedence over the file.
